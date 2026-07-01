@@ -1,0 +1,14 @@
+target/
+project/target/
+project/project/target/
+.bloop/
+.metals/
+.bsp/
+.vscode/
+.idea/
+.DS_Store
+data/
+checkpoints/
+.checkpoint
+*.class
+*.log
